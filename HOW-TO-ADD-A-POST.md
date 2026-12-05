@@ -55,6 +55,8 @@ Claude will:
 4. **Add a card to the category page.** In `category/film/index.html`, copy one whole
    `<article …> … </article>` block, paste it at the top of the list, then change the two
    `href="../../planets/"` links, the `src` of the image, and the title text.
+   The thumbnail is cropped automatically to the same 3:2 frame as the others, centred on
+   the middle of the image (set in `site.css`), so any photo shape works.
 5. **Check it.** Open the folder with a local server (see below) and click through.
 6. **Upload.** Commit and push to GitHub. The site updates in about a minute.
 

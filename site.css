@@ -1,0 +1,17 @@
+/* Custom styles for the static site (not part of the original WordPress theme). */
+
+/* Category grids: every thumbnail fills the same 3:2 frame,
+   cropped around the centre of the image. Change aspect-ratio to resize all frames. */
+.nv-post-thumbnail-wrap a {
+  display: block;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+.nv-post-thumbnail-wrap img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
