@@ -15,3 +15,11 @@
   object-fit: cover;
   object-position: 50% 50%;
 }
+
+/* Project pages: the featured image as a wide strip across the top.
+   Height scales with the window: never below 220px, never above 520px. */
+.nv-post-cover {
+  --height: clamp(220px, 45vh, 520px) !important;
+  min-height: clamp(220px, 45vh, 520px) !important;
+  height: clamp(220px, 45vh, 520px) !important;
+}
