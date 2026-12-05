@@ -22,4 +22,5 @@
   --height: clamp(220px, 45vh, 520px) !important;
   min-height: clamp(220px, 45vh, 520px) !important;
   height: clamp(220px, 45vh, 520px) !important;
+  box-sizing: border-box;
 }
