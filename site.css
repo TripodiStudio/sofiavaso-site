@@ -24,3 +24,52 @@
   height: clamp(220px, 45vh, 520px) !important;
   box-sizing: border-box;
 }
+
+/* Homepage slideshow: every slide cropped to the same frame, centred, so
+   there is no white gap under shorter slides. On desktop the slideshow
+   fills all the space between the header and the footer. */
+body.home .flexslider .slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+@media (min-width: 768px) {
+  body.home main.neve-main {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+  }
+  body.home main.neve-main > .container-fluid,
+  body.home main .row,
+  body.home main .nv-single-page-wrap,
+  body.home main .nv-content-wrap,
+  body.home .metaslider,
+  body.home .metaslider > div {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    width: 100%;
+    max-width: none;
+  }
+  body.home main .row { margin: 0; }
+  body.home .flexslider {
+    flex: 1 1 auto;
+    position: relative;
+    min-height: 0;
+    width: 100%;
+  }
+  body.home .flexslider .slides { position: absolute; inset: 0; height: 100%; }
+  body.home .flexslider .slides li { height: 100%; }
+}
+@media (max-width: 767px) {
+  body.home .flexslider .slides li { aspect-ratio: 1920 / 860; }
+}
+
+/* Footer: keep "Sofia Vaso | All images belong to their respective owners"
+   on one line (the theme squeezed it into a third of the width). */
+.site-footer .hfg-grid { grid-template-columns: 1fr auto auto; }
+@media (min-width: 576px) {
+  .site-footer p { white-space: nowrap; }
+}
