@@ -25,42 +25,18 @@
   box-sizing: border-box;
 }
 
-/* Homepage slideshow: every slide cropped to the same frame, centred, so
-   there is no white gap under shorter slides. The slideshow fills all the
-   space between the header and the footer, on desktop and on phones. */
+/* Homepage slideshow: each photo is shown whole, at its own proportions,
+   full width. The slider's height follows the current photo (smoothHeight in
+   index.html), so the footer sits right under it. On screens taller than
+   photo + footer, the dark footer stretches to the bottom instead of
+   leaving a white gap. */
 body.home .flexslider .slides img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 50%;
+  height: auto;
 }
-body.home main.neve-main {
-  flex: 1 1 auto;
-  display: flex;
-  flex-direction: column;
-}
-body.home main.neve-main > .container-fluid,
-body.home main .row,
-body.home main .nv-single-page-wrap,
-body.home main .nv-content-wrap,
-body.home .metaslider,
-body.home .metaslider > div {
-  flex: 1 1 auto;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  width: 100%;
-  max-width: none;
-}
-body.home main .row { margin: 0; }
-body.home .flexslider {
-  flex: 1 1 auto;
-  position: relative;
-  min-height: 0;
-  width: 100%;
-}
-body.home .flexslider .slides { position: absolute; inset: 0; height: 100%; }
-body.home .flexslider .slides li { height: 100%; }
+body.home .flexslider { overflow: hidden; }
+body.home main.neve-main { flex: 0 0 auto; }
+body.home .site-footer { flex: 1 1 auto; }
 
 /* Footer: keep "Sofia Vaso | All images belong to their respective owners"
    on one line (the theme squeezed it into a third of the width). */
