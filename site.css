@@ -36,7 +36,7 @@ body.home .flexslider .slides img {
 }
 body.home .flexslider { overflow: hidden; }
 body.home main.neve-main { flex: 0 0 auto; }
-body.home .site-footer { flex: 1 1 auto; }
+body.home .site-footer { flex: 1 1 auto; background: #000; }
 
 /* Footer: keep "Sofia Vaso | All images belong to their respective owners"
    on one line (the theme squeezed it into a third of the width). */
