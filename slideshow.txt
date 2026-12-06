@@ -1,0 +1,26 @@
+// ==================================================================
+// slideshow.txt: the photos in the slideshow on the home page,
+// one per line, in the order they appear (top line = first).
+//
+// Write the project folder and the photo, e.g.   planets/5.jpg
+// Clicking the slide opens that project.
+// Any photo of a project works: cover.jpg, 1.jpg, 2.jpg ... or an
+// extra one made for the slideshow (e.g. slide.jpg in that folder).
+// To remove a slide, delete its line. Lines starting with // are notes.
+// ==================================================================
+
+last-tropics/3.jpg
+you-will-only-see-a-flash/3.jpg
+bella/3.jpg
+noi/cover.jpg
+last-tropics/2.jpg
+hopepunk/cover.jpg
+event/slide.jpg
+tvc-2/slide.jpg
+a-new-gender-era/1.jpg
+my-name-is-anti/slide.jpg
+last-tropics/cover.jpg
+guest-star/slide.jpg
+mauve/slide.jpg
+the-hunt/cover.jpg
+planets/5.jpg

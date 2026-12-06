@@ -97,6 +97,25 @@ One project folder per line, in the order of the tiles. Each tile shows that fol
 project, delete its line (the project folder stays). A project can be in two categories by
 listing it in both.
 
+## Home page slideshow
+
+The slideshow is a plain list too: **`slideshow.txt`**, in the main site folder.
+One photo per line, in the order they appear, written as the project folder and the photo:
+
+```
+last-tropics/3.jpg
+bella/3.jpg
+planets/5.jpg
+```
+
+- Clicking a slide opens that project.
+- Any photo of a project works: `cover.jpg`, `1.jpg`, `2.jpg` … To use a picture made just for
+  the slideshow (say, cropped wider), put it in the project's folder as `slide.jpg` (or
+  `slide2.jpg` …) and list it: `mauve/slide.jpg`. Names that aren't numbers don't show on the
+  project page.
+- **Reorder:** move lines. **Remove:** delete the line. A line whose photo doesn't exist is skipped.
+- Wide photos look best; taller ones are shown whole, so the page grows a little while they're on.
+
 ## Editing the bio
 
 The bio text is a plain text file: **`bio/bio.txt`**. Open it in Notepad, edit, save, and upload.
