@@ -271,8 +271,9 @@ One-time setup:
 1. Sign up at https://formspree.io with the email address that should receive the messages.
 2. Click **New form**, name it "sofiavaso.com", and copy the form's ID (the part after
    `https://formspree.io/f/`, e.g. `xyzabcde`).
-3. Open `contact/index.html`, find `https://formspree.io/f/YOUR_FORM_ID`, and replace
-   `YOUR_FORM_ID` with that ID.
+3. Open `contact/index.html`, find `https://formspree.io/f/` followed by the old ID, and replace
+   the old ID with the new one. (Done: the current form is `xkjbnzzz`. This is only needed
+   if the form is ever moved to another Formspree account.)
 4. Publish the site, then send yourself a test message from the live contact page.
    Formspree asks you to confirm the first one by email.
 
