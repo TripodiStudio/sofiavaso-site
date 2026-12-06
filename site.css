@@ -17,11 +17,11 @@
 }
 
 /* Project pages: the featured image as a wide strip across the top.
-   Height scales with the window: never below 220px, never above 520px. */
+   Height scales with the window: never below 260px, never above 620px. */
 .nv-post-cover {
-  --height: clamp(220px, 45vh, 520px) !important;
-  min-height: clamp(220px, 45vh, 520px) !important;
-  height: clamp(220px, 45vh, 520px) !important;
+  --height: clamp(260px, 55vh, 620px) !important;
+  min-height: clamp(260px, 55vh, 620px) !important;
+  height: clamp(260px, 55vh, 620px) !important;
   box-sizing: border-box;
 }
 
@@ -58,3 +58,9 @@ body.home .site-footer { flex: 1 1 auto; background: #000; }
   max-width: 100%;
   margin: 0 auto;
 }
+
+/* Bio page: text comes from bio/bio.txt (built by bio.js). */
+.bio { max-width: 760px; margin: 80px auto 60px; text-align: center; }
+.bio-photo { display: block; width: 300px; max-width: 100%; height: auto; margin: 0 auto 50px; }
+.bio-text p { margin: 0 0 30px; }
+.bio-gap { height: 30px; }

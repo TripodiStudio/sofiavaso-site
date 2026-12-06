@@ -57,6 +57,24 @@ There's no HTML to write for them.
 - **A YouTube video:** on YouTube choose *Share → Embed*, copy the code, and paste it above the
   photos line.
 
+## Editing the bio
+
+The bio text is a plain text file: **`bio/bio.txt`**. Open it in Notepad, edit, save, and upload.
+There's no HTML in it. The rules are written at the top of the file:
+
+```
+Sofia Vaso is a production designer, costume designer ...     ← a normal line
+                                                                ← empty line = a gap
+**Education**                                                   ← **bold**
+- *Visual Arts, IADE Creative University of Lisbon, 2013*      ← "- " = bullet, *italic*
+```
+
+- Each line in the file is one centred line on the page.
+- `**two stars**` around words make them bold, `*one star*` italic. They can be mixed:
+  `- Awarded by the DISFF for **best Production Design** on the film “Last Tropics”`.
+- Lines starting with `//` are notes for her and don't show on the site.
+- The photo is `bio/photo.jpg`: replace that file to change it.
+
 ## The easy way: ask Claude
 
 Open the site folder in Claude Code and say something like:
