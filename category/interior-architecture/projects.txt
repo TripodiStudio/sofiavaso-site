@@ -1,0 +1,11 @@
+// ==================================================================
+// projects.txt: the projects on this category page, one per line,
+// in the order they appear (top line = first tile).
+// Write the project's folder name, e.g.  planets
+// The tile shows that folder's cover.jpg and the Name: from its page.txt.
+// To remove a tile, delete its line. Lines starting with // are notes.
+// ==================================================================
+
+loft-at-filopappou-hill
+studio-at-petralona
+house-at-petralona

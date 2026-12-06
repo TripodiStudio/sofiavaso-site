@@ -14,6 +14,8 @@ planets/
   index.html     ← the page itself: never needs editing
 ```
 
+and each category page has a list of its projects in `category/<name>/projects.txt`.
+
 There's no HTML to write. The page reads `page.txt` and shows `1.jpg`, `2.jpg`, `3.jpg`, …
 in number order by itself.
 
@@ -64,10 +66,9 @@ The same rules are written at the top of every `page.txt`.
    - The names must end in lowercase **`.jpg`** (not `.JPG`, `.jpeg` or `.png`).
    - Make them small first: about 2000px wide and under about 500 KB each.
 3. **Edit `page.txt`**: the name, the credits and any video links.
-4. **Add the project to its category page.** (We'll make this simpler too.) In `category/film/index.html`
-   (or `tvc` / `interior-architecture`), copy one whole `<article …> … </article>` block, paste it at
-   the top of the list, and in the copy change `planets` (or whichever project it was) to the new
-   folder name in the two links and the image, and the title text.
+4. **Add it to its category page:** open `category/film/projects.txt` (or `tvc` /
+   `interior-architecture`) and write the folder name on a new line, e.g. `my-new-film`.
+   The top line is the first tile, so put it at the top to show it first.
 5. **Check it** (see "Previewing locally"), then **upload**: commit and push to GitHub.
    The site updates in about a minute.
 
@@ -77,7 +78,24 @@ The same rules are written at the top of every `page.txt`.
 - **Add a photo:** drop in the next number (e.g. `11.jpg`).
 - **Reorder:** rename the files.
 - **Remove one:** delete it. Renumbering isn't strictly needed, because small gaps are skipped.
-- **Change the strip:** replace `cover.jpg`.
+- **Change the strip:** replace `cover.jpg` (it's also the tile on the category page).
+
+### Category pages
+
+The tiles on Film, TVC / Other and Interior Architecture come from a plain list in each
+category's folder, e.g. `category/film/projects.txt`:
+
+```
+last-tropics
+bella
+planets
+...
+```
+
+One project folder per line, in the order of the tiles. Each tile shows that folder's
+`cover.jpg` and the `Name:` from its `page.txt`. To **reorder**, move lines; to **hide** a
+project, delete its line (the project folder stays). A project can be in two categories by
+listing it in both.
 
 ## Editing the bio
 

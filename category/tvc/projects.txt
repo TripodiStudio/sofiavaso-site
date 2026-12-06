@@ -1,0 +1,18 @@
+// ==================================================================
+// projects.txt: the projects on this category page, one per line,
+// in the order they appear (top line = first tile).
+// Write the project's folder name, e.g.  planets
+// The tile shows that folder's cover.jpg and the Name: from its page.txt.
+// To remove a tile, delete its line. Lines starting with // are notes.
+// ==================================================================
+
+you-will-only-see-a-flash
+a-new-gender-era
+iris-awards-2022
+tvc-2
+event
+tvc-1
+actionaidhellas
+bread-factory
+glorious-moments
+hungry-not
