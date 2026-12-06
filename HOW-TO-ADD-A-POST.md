@@ -5,7 +5,7 @@ The site is plain files now, so there's no WordPress, no login, and nothing to u
 
 ```
 planets/
-  index.html     ← the page: project name and credits
+  index.html     ← the page: name, videos and credits (search it for "EDIT HERE")
   cover.jpg      ← the wide strip at the top (also the thumbnail on the category page)
   1.jpg          ← photos, shown in this order
   2.jpg
@@ -26,15 +26,32 @@ There's no HTML to write for them.
    - `1.jpg`, `2.jpg`, `3.jpg` … : the photos, in the order they should appear.
    - The names must end in lowercase **`.jpg`** (not `.JPG`, `.jpeg` or `.png`).
    - Make them small first: about 2000px wide and under about 500 KB each.
-3. **Open `index.html`** in any text editor (Notepad works). There are two things to edit:
-   - The project name, near the top:
-     `<h1 class="title entry-title">Project name</h1>`
-   - The credits, between the two `====` lines, one line each:
-     ```html
-     <p class="wp-block-paragraph">Director: Someone</p>
-     ```
-     Add or delete lines as needed. Leave the line `<div class="project-photos"></div>` alone:
-     that's where the photos appear.
+3. **Open `index.html`** in any text editor (Notepad works), press **Ctrl+F** and search for
+   **`EDIT HERE`**. Everything to change is in that one block, which ends at `END OF EDITING`.
+   It has four labelled parts, and each one explains itself:
+
+   ```html
+   <!-- ==== NAME ==== -->
+   <div class="project-name">My New Film</div>           ← the project name
+
+   <!-- ==== VIDEOS ==== -->
+   <div class="project-videos">
+   https://www.youtube.com/watch?v=awO26V5_umE              ← YouTube links, one per line
+   </div>                                                   (leave empty if there are none)
+
+   <!-- ==== PHOTOS ==== -->
+   <div class="project-photos"></div>                    ← leave as is: 1.jpg, 2.jpg … appear here
+
+   <!-- ==== TEXT ==== -->
+   <p class="wp-block-paragraph">Director: Someone</p>   ← one line of credits each
+   <p class="wp-block-paragraph">DOP: Someone</p>
+   ```
+
+   - **Name:** change the words between `>` and `<`.
+   - **Videos:** paste the link exactly as it appears in the browser's address bar on YouTube.
+     Short `youtu.be/…` links from the *Share* button and Vimeo links work too.
+   - **Text:** change the words between `<p class="wp-block-paragraph">` and `</p>`.
+     To add a line, copy a whole line; to remove one, delete the whole line.
 4. **Add the project to its category page.** (We'll make this simpler too.) In `category/film/index.html`
    (or `tvc` / `interior-architecture`), copy one whole `<article …> … </article>` block, paste it at
    the top of the list, and in the copy change `planets` (or whichever project it was) to the new
@@ -51,11 +68,12 @@ There's no HTML to write for them.
 
 ### Optional extras
 
-- **Small photos**, centred, like the interior architecture pages: change the photos line to
+- **Small photos**, centred, like the interior architecture pages: in the PHOTOS part, write
   `<div class="project-photos" data-size="small"></div>`.
-- **Text above the photos**, like the interior architecture pages: move the photos line below the text.
-- **A YouTube video:** on YouTube choose *Share → Embed*, copy the code, and paste it above the
-  photos line.
+- **Text above the photos**, like the interior architecture pages: move the whole TEXT part
+  (its label and its lines) above the PHOTOS part.
+- **An older, squarer video** (4:3 instead of widescreen): add ` 4:3` after its link, e.g.
+  `https://www.youtube.com/watch?v=EDicCJP19I8 4:3`.
 
 ## Editing the bio
 
