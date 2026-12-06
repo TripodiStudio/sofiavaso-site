@@ -45,3 +45,16 @@ body.home .site-footer { flex: 1 1 auto; background: #000; }
 @media (min-width: 576px) {
   .site-footer p { white-space: nowrap; }
 }
+
+/* Project photos (drawn by project.js from 1.jpg, 2.jpg ...). */
+.project-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* data-size="small": 350px wide and centred, as on the interior architecture pages. */
+.project-photos[data-size="small"] img {
+  width: 350px;
+  max-width: 100%;
+  margin: 0 auto;
+}

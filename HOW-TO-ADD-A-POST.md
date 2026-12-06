@@ -1,74 +1,77 @@
 # How to add a new project to sofiavaso.com
 
-The site is plain HTML files now, so there's no WordPress, no login, and nothing to update.
-Every page is a folder with an `index.html` inside it:
+The site is plain files now, so there's no WordPress, no login, and nothing to update.
+**Each project is one folder** holding everything about it:
 
 ```
-index.html                    ← homepage (the slideshow)
-bio/index.html
-contact/index.html
-category/film/index.html      ← the "film" grid
-category/tvc/index.html       ← the "tvc / other" grid
-category/interior-architecture/index.html
-planets/index.html            ← one project = one folder
-bella/index.html
-...
-wp-content/uploads/…          ← all the images
+planets/
+  index.html     ← the page: project name and credits
+  cover.jpg      ← the wide strip at the top (also the thumbnail on the category page)
+  1.jpg          ← photos, shown in this order
+  2.jpg
+  3.jpg
+  ...
 ```
 
-## The easy way: ask Claude
+The photos appear on the page automatically: `1.jpg`, `2.jpg`, `3.jpg`, … in number order.
+There's no HTML to write for them.
 
-Open this folder in Claude Code (or upload the files) and say something like:
+## Adding a project
 
-> Add a new film project called "My New Film". Copy the `planets` folder as a template.
-> The images are in `new-images/` (put them in `wp-content/uploads/2027/`).
-> The credits are: Director: …, Writer: …, Production Designer: Sofia Vaso …
-> Use the first image as the thumbnail and add it to the top of the film category page.
-
-Claude will:
-1. Copy `planets/` to a new folder such as `my-new-film/`.
-2. Change the `<title>`, the canonical link, the cover image, the images, and the credit text.
-3. Shrink the images (keep them under about 2000px wide and under 500 KB).
-4. Add a card for it at the top of `category/film/index.html` (or `tvc` / `interior-architecture`).
-5. Optionally, add a slide to the homepage slideshow in `index.html`.
-
-## Doing it by hand
-
-1. **Copy a folder.** Copy the `planets` folder and rename it, for example to `my-new-film`.
+1. **Copy the `_new-project` folder** and rename the copy, for example to `my-new-film`.
    Use lowercase letters and dashes only, because the folder name becomes the address
    (`sofiavaso.com/my-new-film/`).
-2. **Add images.** Put the photos in `wp-content/uploads/2027/` (any folder works).
-   Make them small first: about 2000px wide and saved as JPG.
-3. **Edit `my-new-film/index.html`** in any text editor:
-   - `<title>Planets &#8211; sofia vaso</title>`: change the name.
-   - `<link rel="canonical" href="https://sofiavaso.com/planets/" />`: change it to the new address.
-   - `<div class="nv-post-cover" style="background-image:url(../wp-content/uploads/…)">`: the wide strip at the top.
-     Point it at one of the new photos; it is cropped to a strip automatically.
-   - `<h1 class="title entry-title">Planets</h1>` (right after the strip): change the name.
-   - Everything between `<div class="nv-content-wrap entry-content">` and the next `</div>`
-     is the project itself: replace the old pictures and credits with the new ones.
-   - Each picture is one line:
-     ```html
-     <figure class="wp-block-image size-large"><img src="../wp-content/uploads/2027/photo1.jpg" alt="" /></figure>
-     ```
-     Add, remove or reorder these lines.
-   - Each credit line looks like this:
+2. **Add the photos to that folder:**
+   - `cover.jpg`: the image for the wide strip at the top.
+   - `1.jpg`, `2.jpg`, `3.jpg` … : the photos, in the order they should appear.
+   - The names must end in lowercase **`.jpg`** (not `.JPG`, `.jpeg` or `.png`).
+   - Make them small first: about 2000px wide and under about 500 KB each.
+3. **Open `index.html`** in any text editor (Notepad works). There are two things to edit:
+   - The project name, near the top:
+     `<h1 class="title entry-title">Project name</h1>`
+   - The credits, between the two `====` lines, one line each:
      ```html
      <p class="wp-block-paragraph">Director: Someone</p>
      ```
-4. **Add a card to the category page.** In `category/film/index.html`, copy one whole
-   `<article …> … </article>` block, paste it at the top of the list, then change the two
-   `href="../../planets/"` links, the `title="…"`, the `src` of the image, and the title text.
-   Give the card's `id="post-…"` any number not used elsewhere on that page (e.g. `post-2027`).
-   The thumbnail is cropped automatically to the same 3:2 frame as the others, centred on
-   the middle of the image (set in `site.css`), so any photo shape works.
-5. **Check it.** Open the folder with a local server (see below) and click through.
-6. **Upload.** Commit and push to GitHub. The site updates in about a minute.
+     Add or delete lines as needed. Leave the line `<div class="project-photos"></div>` alone:
+     that's where the photos appear.
+4. **Add the project to its category page.** (We'll make this simpler too.) In `category/film/index.html`
+   (or `tvc` / `interior-architecture`), copy one whole `<article …> … </article>` block, paste it at
+   the top of the list, and in the copy change `planets` (or whichever project it was) to the new
+   folder name in the two links and the image, and the title text.
+5. **Check it** (see "Previewing locally"), then **upload**: commit and push to GitHub.
+   The site updates in about a minute.
+
+### Changing an existing project
+
+- **Add a photo:** drop in the next number (e.g. `11.jpg`).
+- **Reorder:** rename the files.
+- **Remove one:** delete it. Renumbering isn't strictly needed, because small gaps are skipped.
+- **Change the strip:** replace `cover.jpg`.
+
+### Optional extras
+
+- **Small photos**, centred, like the interior architecture pages: change the photos line to
+  `<div class="project-photos" data-size="small"></div>`.
+- **Text above the photos**, like the interior architecture pages: move the photos line below the text.
+- **A YouTube video:** on YouTube choose *Share → Embed*, copy the code, and paste it above the
+  photos line.
+
+## The easy way: ask Claude
+
+Open the site folder in Claude Code and say something like:
+
+> Add a new film project called "My New Film". The photos are in `C:\Users\…\new-film-photos`.
+> Use `first-still.jpg` as the cover. The credits are: Director: …, Writer: …,
+> Production Designer: Sofia Vaso … Add it to the top of the film category page.
+
+Claude will copy `_new-project`, resize and rename the photos to `cover.jpg`, `1.jpg`, `2.jpg` …,
+fill in the name and credits, and add the card to the category page.
 
 ## Previewing locally
 
-Links point to folders (`../planets/`), so double-clicking an HTML file will not navigate properly.
-Run a tiny local server from this folder instead:
+Links point to folders and the photos load through a small script, so double-clicking
+`index.html` won't show the page properly. Run a tiny local server from the site folder instead:
 
 ```
 python -m http.server 8000
