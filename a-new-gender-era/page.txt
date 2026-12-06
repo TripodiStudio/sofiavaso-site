@@ -1,0 +1,29 @@
+// ==================================================================
+// page.txt: everything written on this project's page.
+// Edit, save, upload. Lines starting with // are notes and don't show.
+//
+//   Name: ...            the project name (top of the page, browser tab)
+//   any line             one line of text
+//   empty line           a gap between lines of text
+//   ## words             a heading
+//   **words**  *words*   bold, italic
+//   a YouTube link       the video appears at that spot (add  4:3  after
+//                        the link for an old-TV shaped video)
+//   [photos]             where 1.jpg, 2.jpg ... appear
+//   [small photos]       the same, small and centred
+// ==================================================================
+
+Name: a new gender era
+
+https://www.youtube.com/watch?v=EDicCJP19I8 4:3
+https://www.youtube.com/watch?v=pehKeM6s8NU 4:3
+
+[photos]
+
+Digital Campaign | A new gender era
+Director: Alexis Koukias – Pantelis
+DOP: Petros Goritsas
+Art Director: Sofia Vaso
+Styling: Sofia Vaso
+Production : Alexis Koukias – Pantelis, Maria Repousi
+Actors : Nikolakis Zegkinoglou, Danae Mikedi Prodromou

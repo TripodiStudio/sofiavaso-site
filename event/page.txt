@@ -1,0 +1,22 @@
+// ==================================================================
+// page.txt: everything written on this project's page.
+// Edit, save, upload. Lines starting with // are notes and don't show.
+//
+//   Name: ...            the project name (top of the page, browser tab)
+//   any line             one line of text
+//   empty line           a gap between lines of text
+//   ## words             a heading
+//   **words**  *words*   bold, italic
+//   a YouTube link       the video appears at that spot (add  4:3  after
+//                        the link for an old-TV shaped video)
+//   [photos]             where 1.jpg, 2.jpg ... appear
+//   [small photos]       the same, small and centred
+// ==================================================================
+
+Name: iris awards 2021
+
+[photos]
+
+Hellenic Film Academy – Iris Awards 2021
+Director: Panagiotis Fafoutis
+Art Director: Sofia Vaso

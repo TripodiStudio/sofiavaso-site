@@ -5,16 +5,53 @@ The site is plain files now, so there's no WordPress, no login, and nothing to u
 
 ```
 planets/
-  index.html     ← the page: name, videos and credits (search it for "EDIT HERE")
+  page.txt       ← the words: name, credits, video links (a plain text file)
   cover.jpg      ← the wide strip at the top (also the thumbnail on the category page)
   1.jpg          ← photos, shown in this order
   2.jpg
   3.jpg
   ...
+  index.html     ← the page itself: never needs editing
 ```
 
-The photos appear on the page automatically: `1.jpg`, `2.jpg`, `3.jpg`, … in number order.
-There's no HTML to write for them.
+There's no HTML to write. The page reads `page.txt` and shows `1.jpg`, `2.jpg`, `3.jpg`, …
+in number order by itself.
+
+## page.txt
+
+Open it in Notepad. It looks like this (Planets):
+
+```
+Name: Planets
+
+[photos]
+
+Planets
+Director: Fili Olsefski
+Writer: Andreas Vakalios
+DOP: Fili Olsefski
+```
+
+Each line does one thing, and **the order of the lines is the order on the page**:
+
+| Line                                    | Shows                                               |
+|-----------------------------------------|-----------------------------------------------------|
+| `Name: Planets`                         | the project name, on the strip and in the browser tab |
+| `Director: Fili Olsefski`               | one line of text                                    |
+| an empty line                           | a gap between two lines of text                     |
+| `## Some heading`                       | a heading (as on the interior architecture pages)   |
+| `**words**` / `*words*`                 | **bold** / *italic*                                 |
+| `https://www.youtube.com/watch?v=…`     | the video, at that spot                             |
+| `[photos]`                              | the photos 1.jpg, 2.jpg … (at the end if left out)  |
+| `[small photos]`                        | the photos, small and centred (interior architecture) |
+| `// a note`                             | nothing: notes for her                              |
+
+So a video can go above the photos, below them, or between two lines of credits: just put
+its link on that line. Paste the link exactly as it appears in YouTube's address bar;
+short `youtu.be/…` links from the *Share* button and Vimeo links work too. For an older,
+squarer video add ` 4:3` after the link: `https://www.youtube.com/watch?v=EDicCJP19I8 4:3`.
+
+The same rules are written at the top of every `page.txt`.
 
 ## Adding a project
 
@@ -26,32 +63,7 @@ There's no HTML to write for them.
    - `1.jpg`, `2.jpg`, `3.jpg` … : the photos, in the order they should appear.
    - The names must end in lowercase **`.jpg`** (not `.JPG`, `.jpeg` or `.png`).
    - Make them small first: about 2000px wide and under about 500 KB each.
-3. **Open `index.html`** in any text editor (Notepad works), press **Ctrl+F** and search for
-   **`EDIT HERE`**. Everything to change is in that one block, which ends at `END OF EDITING`.
-   It has four labelled parts, and each one explains itself:
-
-   ```html
-   <!-- ==== NAME ==== -->
-   <div class="project-name">My New Film</div>           ← the project name
-
-   <!-- ==== VIDEOS ==== -->
-   <div class="project-videos">
-   https://www.youtube.com/watch?v=awO26V5_umE              ← YouTube links, one per line
-   </div>                                                   (leave empty if there are none)
-
-   <!-- ==== PHOTOS ==== -->
-   <div class="project-photos"></div>                    ← leave as is: 1.jpg, 2.jpg … appear here
-
-   <!-- ==== TEXT ==== -->
-   <p class="wp-block-paragraph">Director: Someone</p>   ← one line of credits each
-   <p class="wp-block-paragraph">DOP: Someone</p>
-   ```
-
-   - **Name:** change the words between `>` and `<`.
-   - **Videos:** paste the link exactly as it appears in the browser's address bar on YouTube.
-     Short `youtu.be/…` links from the *Share* button and Vimeo links work too.
-   - **Text:** change the words between `<p class="wp-block-paragraph">` and `</p>`.
-     To add a line, copy a whole line; to remove one, delete the whole line.
+3. **Edit `page.txt`**: the name, the credits and any video links.
 4. **Add the project to its category page.** (We'll make this simpler too.) In `category/film/index.html`
    (or `tvc` / `interior-architecture`), copy one whole `<article …> … </article>` block, paste it at
    the top of the list, and in the copy change `planets` (or whichever project it was) to the new
@@ -61,19 +73,11 @@ There's no HTML to write for them.
 
 ### Changing an existing project
 
+- **Change the words or videos:** edit its `page.txt`.
 - **Add a photo:** drop in the next number (e.g. `11.jpg`).
 - **Reorder:** rename the files.
 - **Remove one:** delete it. Renumbering isn't strictly needed, because small gaps are skipped.
 - **Change the strip:** replace `cover.jpg`.
-
-### Optional extras
-
-- **Small photos**, centred, like the interior architecture pages: in the PHOTOS part, write
-  `<div class="project-photos" data-size="small"></div>`.
-- **Text above the photos**, like the interior architecture pages: move the whole TEXT part
-  (its label and its lines) above the PHOTOS part.
-- **An older, squarer video** (4:3 instead of widescreen): add ` 4:3` after its link, e.g.
-  `https://www.youtube.com/watch?v=EDicCJP19I8 4:3`.
 
 ## Editing the bio
 
@@ -102,7 +106,7 @@ Open the site folder in Claude Code and say something like:
 > Production Designer: Sofia Vaso … Add it to the top of the film category page.
 
 Claude will copy `_new-project`, resize and rename the photos to `cover.jpg`, `1.jpg`, `2.jpg` …,
-fill in the name and credits, and add the card to the category page.
+write `page.txt`, and add the card to the category page.
 
 ## Previewing locally
 

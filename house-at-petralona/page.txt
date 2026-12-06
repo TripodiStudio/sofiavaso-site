@@ -1,0 +1,23 @@
+// ==================================================================
+// page.txt: everything written on this project's page.
+// Edit, save, upload. Lines starting with // are notes and don't show.
+//
+//   Name: ...            the project name (top of the page, browser tab)
+//   any line             one line of text
+//   empty line           a gap between lines of text
+//   ## words             a heading
+//   **words**  *words*   bold, italic
+//   a YouTube link       the video appears at that spot (add  4:3  after
+//                        the link for an old-TV shaped video)
+//   [photos]             where 1.jpg, 2.jpg ... appear
+//   [small photos]       the same, small and centred
+// ==================================================================
+
+Name: apartment at dexameni hill
+
+## **Apartment in Dexameni**
+This apartment is located in a two-story building from the 1960s, bearing architectural elements reminiscent of interwar Athenian buildings. A defining feature of the residence is its privileged position directly across from the hill of Dexameni, offering expansive views of greenery and establishing a strong connection with the surrounding natural environment.
+Generous openings in all primary spaces reinforce the seamless integration between interior and exterior, allowing for continuous visual flow throughout the apartment. Building on this quality, the layout was restructured to eliminate unnecessary corridors, enhancing spatial efficiency and creating a sense of openness and fluidity. The result is a living space where all zones are visually and functionally interconnected, giving the impression of a much larger area.
+Inspired by Japanese architecture, the design emphasizes material simplicity and subtle spatial transitions. Although located in the heart of Athens, the apartment conveys the atmosphere and tranquility of a countryside home.
+
+[small photos]

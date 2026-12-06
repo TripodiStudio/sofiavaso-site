@@ -1,0 +1,30 @@
+// ==================================================================
+// page.txt: everything written on this project's page.
+// Edit, save, upload. Lines starting with // are notes and don't show.
+//
+//   Name: ...            the project name (top of the page, browser tab)
+//   any line             one line of text
+//   empty line           a gap between lines of text
+//   ## words             a heading
+//   **words**  *words*   bold, italic
+//   a YouTube link       the video appears at that spot (add  4:3  after
+//                        the link for an old-TV shaped video)
+//   [photos]             where 1.jpg, 2.jpg ... appear
+//   [small photos]       the same, small and centred
+// ==================================================================
+
+Name: last tropics
+
+[photos]
+
+Logline
+A dystopian story, in a post pandemic world where a group of three, fish and fight for their survival.
+
+last tropics
+Director: Thanasis Trouboukis
+Writer: Thanasis Trouboukis
+DOP: Konstantinos Koukoulios GSC
+Production Designer: Sofia Vaso
+Costume Designer: Sofia Vaso
+Production Company : Avion Films
+Cast: Nikolakis Zegkinoglou, Zoe Sigalou, Vasilis Koutsogiannis
