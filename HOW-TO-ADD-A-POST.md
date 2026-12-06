@@ -42,7 +42,11 @@ Claude will:
 3. **Edit `my-new-film/index.html`** in any text editor:
    - `<title>Planets &#8211; sofia vaso</title>`: change the name.
    - `<link rel="canonical" href="https://sofiavaso.com/planets/" />`: change it to the new address.
-   - `<div class="nv-post-cover" style="background-image:url(../wp-content/uploads/…)">`: the big image at the top.
+   - `<div class="nv-post-cover" style="background-image:url(../wp-content/uploads/…)">`: the wide strip at the top.
+     Point it at one of the new photos; it is cropped to a strip automatically.
+   - `<h1 class="title entry-title">Planets</h1>` (right after the strip): change the name.
+   - Everything between `<div class="nv-content-wrap entry-content">` and the next `</div>`
+     is the project itself: replace the old pictures and credits with the new ones.
    - Each picture is one line:
      ```html
      <figure class="wp-block-image size-large"><img src="../wp-content/uploads/2027/photo1.jpg" alt="" /></figure>
@@ -54,7 +58,8 @@ Claude will:
      ```
 4. **Add a card to the category page.** In `category/film/index.html`, copy one whole
    `<article …> … </article>` block, paste it at the top of the list, then change the two
-   `href="../../planets/"` links, the `src` of the image, and the title text.
+   `href="../../planets/"` links, the `title="…"`, the `src` of the image, and the title text.
+   Give the card's `id="post-…"` any number not used elsewhere on that page (e.g. `post-2027`).
    The thumbnail is cropped automatically to the same 3:2 frame as the others, centred on
    the middle of the image (set in `site.css`), so any photo shape works.
 5. **Check it.** Open the folder with a local server (see below) and click through.
